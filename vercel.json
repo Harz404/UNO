@@ -1,0 +1,4 @@
+{
+  "outputDirectory": "public",
+  "functions": { "api/game.js": { "maxDuration": 10 } }
+}
